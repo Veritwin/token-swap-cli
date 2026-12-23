@@ -1,8 +1,8 @@
 # Veritwin Token Swap CLI
 
 `veritwin` swaps tokens across chains through Veritwin's token swap service, from a terminal or a
-script. It holds no keys: you sign every step yourself, in your own wallet on a signing page the CLI
-serves on your machine, or with your own signer program (`--sign-with`).
+script. It holds no private keys: you sign every step yourself, in your own wallet on a signing page
+the CLI serves on your machine, or with your own signer program (`--sign-with`).
 
 ## Install
 
@@ -38,7 +38,9 @@ veritwin --version
 
 ## Use
 
-The service needs an api key from Veritwin, given in the environment only (never as an option):
+The service needs an api key, given in the environment only (never as an option). Create one on
+your Veritwin account page: the api's address (in `veritwin --version`) followed by
+`/v1/account/`. Give it the scopes it needs: `read`, and `write` to swap.
 
 ```sh
 export VERITWIN_API_TOKEN=vtk_...
